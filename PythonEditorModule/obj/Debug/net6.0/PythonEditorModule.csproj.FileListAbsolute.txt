@@ -1,0 +1,13 @@
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\PythonEditorModule.csproj.AssemblyReference.cache
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\Avalonia\Resources.Inputs.cache
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\PythonEditorModule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\PythonEditorModule.AssemblyInfoInputs.cache
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\PythonEditorModule.AssemblyInfo.cs
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\PythonEditorModule.csproj.CoreCompileInputs.cache
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\bin\Debug\net6.0\PythonEditorModule.deps.json
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\bin\Debug\net6.0\PythonEditorModule.dll
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\bin\Debug\net6.0\PythonEditorModule.pdb
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\PythonEditorModule.dll
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\refint\PythonEditorModule.dll
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\PythonEditorModule.pdb
+C:\Users\odoka\826\PythonEdit\PythonEditorModule\obj\Debug\net6.0\ref\PythonEditorModule.dll
